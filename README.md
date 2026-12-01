@@ -1,4 +1,4 @@
-# Pler — Plugin de Estabilidade e Economia de RAM
+# Pler — Plugin de Estabilidade e Economia de RAM - IA utilziada
 
 Extensão leve (Manifest V3) desenvolvida por **profgeografo1** para melhorar a fluidez e reduzir o consumo de memória RAM em Chromebooks e computadores com hardware limitado.
 
