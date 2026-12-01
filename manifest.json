@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "Pler - Plugin de estabilidade e economia de RAM",
+  "short_name": "Pler",
+  "version": "1.0.0",
+  "description": "Plugin leve para economia de RAM, hibernação automática de abas ociosas e bloqueio de scripts pesados.",
+  "author": "profgeografo1",
+  "homepage_url": "https://github.com/profgeografo1",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "tabs",
+    "alarms",
+    "storage",
+    "declarativeNetRequest",
+    "system.memory",
+    "scripting"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "Pler - Estabilidade e Economia de RAM",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "ruleset_1",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  }
+}
